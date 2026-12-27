@@ -18,9 +18,10 @@ imm_build = custom_target('imm_build',
 imm = declare_dependency(
     compile_args: [],
     include_directories: include_directories('subprojects/imm/src'),
+#    link_with: imm_build,
     link_args: [
-        '-L' + imm_src_dir,
-        '-limm',
+    	'-L' + imm_src_dir,
+    	'-limm',
         '-Wl,-rpath,' + imm_src_dir,
     ],
 )
