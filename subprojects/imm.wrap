@@ -1,4 +1,4 @@
 [wrap-git]
-url = https://codeberg.org/gnom2949/IntMemoryManager.git
+url = https://codeberg.org/imm-org/imm.git
 revision = head
 depth = 1
